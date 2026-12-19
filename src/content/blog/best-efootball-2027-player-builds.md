@@ -2,10 +2,11 @@
 title: "Best eFootball 2027 Player Builds for Every Position"
 description: "Find the best eFootball 2027 player builds for every position. Learn which progression categories to prioritise for CF, wingers, AMF, midfielders, CBs and goalkeepers, with tips on point allocation, Boosters and player development."
 slug: "best-efootball-2027-player-builds"
-date: "2026-12-19T23:32:00Z
+date: "2026-12-19T23:38:00Z
 author: "Mr Omotola"
-cover_image: "/assets/posts/best-efootball-2027-player-builds-cover.jpg"
-cover_alt: "eFootball 2027 Player Progression screen with a striker build"
+cover: "/assets/posts/best-efootball
+2027player-builds-cover.jpg"
+alt: "eFootball 2027 Player Progression screen with a striker build"
 tags: ["eFootball"]
 ---
 
