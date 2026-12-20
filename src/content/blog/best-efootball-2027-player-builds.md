@@ -10,7 +10,7 @@ tags: ["eFootball"]
 ---
 
 ##  Preface
-![eFootball 2027 player progression and development screen](/assets/posts/placeholder-1.jpg)
+![eFootball 2027 player progression and development screen](/assets/posts/efootball-2027-player-progression-screen.jpg)
 
 Pull a top card, drop it into your squad, and it still plays like a stranger. Heavy first touch, late to every through ball, tired by the 70th minute. Most of the time the card is fine. The build is the problem.
 
@@ -34,7 +34,7 @@ The reason it matters is the ceiling. A card's base stats tell you what he is on
 6. **Fix one weakness at most.** If you patch everything, you get a 78 across the board.
 7. **Play three or four matches before judging.** If he keeps losing duels or running out of gas, reset and adjust.
 
-![Manual player progression point allocation in eFootball](/assets/posts/placeholder-2.jpg)
+![Manual player progression point allocation in eFootball](/assets/posts/efootball-manual-progression-allocation.jpg)
 
 ## Understanding Player Progression Points and Attributes
 
@@ -129,7 +129,7 @@ Midfield builds are mostly about endurance and decision quality.
 
 The classic mistake is an anchor with no Passing. He wins the ball, then gives it straight back. A handful of points in Passing fixes that.
 
-![eFootball 2027 midfielder and defender player builds](/assets/posts/placeholder-3.jpg)
+![eFootball 2027 midfielder and defender player builds](/assets/posts/efootball-2027-midfielder-defender-builds.jpg)
 
 ## Best CB Builds
 
